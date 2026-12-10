@@ -210,7 +210,11 @@
             }
         
             // 遇到 high demand 時自動重試，若仍塞車可依序嘗試備用影像模型
-            const candidateModels = ["gemini-2.5-flash-image"];
+            const candidateModels = [
+                "gemini-nano-banana-3",
+                "gemini-nano-banana-2.1",
+                "gemini-3-pro-image"
+            ];
             const maxRetriesPerModel = 3;
             let lastError = null;
         
